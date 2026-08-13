@@ -9,5 +9,6 @@ dependencies = [
     "langchain-google-genai>=4.2.6",
     "langgraph>=1.2.7",
     "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
     "streamlit>=1.61.1",
 ]
